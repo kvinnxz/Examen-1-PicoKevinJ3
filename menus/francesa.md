@@ -7,3 +7,8 @@ La gastronomía francesa se caracteriza por su refinamiento, elegancia y uso de 
 - **Boeuf Bourguignon:**Un estofado de carne de res cocinado lentamente en vino tinto, acompañado de cebollas, champiñones y tocino, según Berlitz. 
 -**Coq au Vin:**Un plato de pollo estofado en vino, tradicionalmente tinto, con champiñones, cebollas y a veces tocino.
 -**Soupe à l'oignon:**Una sopa de cebolla gratinada con queso, tradicionalmente hecha con caldo de carne y vino blanco, según Berlitz. 
+
+## Bebidas recomendadas:
+- **Pastis:** Un licor anisado tradicional, especialmente popular en la Provenza. 
+- **Lillet:** Un aperitivo a base de vino, con diferentes variedades como el Lillet Rouge, Blanc y Rosé.
+- **Chambord:** Un licor de frambuesa que se utiliza en cócteles como el Martini Francés. 
