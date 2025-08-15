@@ -11,3 +11,7 @@ La comida vegetariana es aquella que excluye la carne, aves y pescado. Se basa p
 ## Bebidas recomendadas:
 - **SMOOTHIE DE PIÑA COLADA.** Este smoothie se destaca por su dulzura y frescor.
 - **Bebida de Avena:** Cremosa y rica en fibra, ideal para sustituir la leche en el café o en recetas horneadas. 
+
+## Consejos:
+- es crucial planificar bien las comidas, asegurándose de incluir una variedad de alimentos vegetales para obtener todos los nutrientes necesarios
+- Es importante consumir suficientes proteínas, hierro, calcio y vitamina B12, que pueden requerir suplementos en algunas dietas vegetarianas más restrictivas.
