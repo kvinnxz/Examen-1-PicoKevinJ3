@@ -12,3 +12,7 @@ La comida india se caracteriza por su riqueza en sabores, aromas y colores, resu
 - **Golden Milk o leche dorada:** Una bebida caliente a base de leche, cúrcuma y especias, conocida por sus propiedades antiinflamatorias. 
 - **Lassi salado de hierbabuena y cardamomo:** Una opción refrescante y diferente al lassi dulce tradicional. 
 - **Bebidas a base de frutas:** Como el lassi de mango, son populares y refrescantes, especialmente en climas cálidos. 
+
+## Consejos:
+- Se recomienda evitar la comida callejera, optar por restaurantes concurridos y confiar en bebidas embotelladas.
+- Es útil conocer las costumbres locales, como comer con la mano derecha y disfrutar de la variedad de sabores y texturas que ofrece la cocina india
