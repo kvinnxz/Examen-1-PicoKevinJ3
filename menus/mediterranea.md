@@ -7,3 +7,8 @@ La comida mediterránea se caracteriza por un alto consumo de vegetales, frutas,
 - **Fideuá:** Similar a la paella, pero con fideos en lugar de arroz, tradicional de Valencia. 
 -**Gazpacho:**Una sopa fría de tomate, pepino, pimiento y ajo, perfecta para el verano. 
 -**Ajoblanco:** Una sopa fría de almendras, pan, ajo y aceite de oliva, típica de Andalucía. 
+
+## Bebidas recomendadas:
+- **Vino:** Una bebida fundamental en la dieta mediterránea, con variedades según la región. 
+- **Licores:** Ouzo (Grecia), Limoncello (Italia), Orujo (España). 
+- **Bebidas cítricas:** Agua de Valencia (España), limonada de lavanda (inspirada en el Mediterráneo
