@@ -8,3 +8,8 @@ La comida china es reconocida por su gran diversidad, sabores intensos y técnic
 - **Pollo Kung Pao:** Un plato picante con pollo, cacahuates y verduras salteadas. 
 - **Cerdo agridulce:** Un plato clásico con trozos de cerdo fritos y bañados en una salsa agridulce. 
 - **Arroz frito:** Un plato versátil que puede incluir carne, verduras y huevo, salteado con arroz. 
+
+## Bebidas recomendadas: 
+- **Tsingtao:**Una cerveza china muy popular, ligera y refrescante, ideal para acompañar platos variados. 
+- **Baijiu:**Un licor blanco chino, destilado y fuerte, considerado la bebida nacional. 
+- **Tés:** El té verde, el té de jazmín y el té oolong son opciones clásicas que complementan bien los sabores de la comida china.
