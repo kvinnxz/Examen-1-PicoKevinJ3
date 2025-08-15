@@ -12,3 +12,7 @@ La gastronomía francesa se caracteriza por su refinamiento, elegancia y uso de 
 - **Pastis:** Un licor anisado tradicional, especialmente popular en la Provenza. 
 - **Lillet:** Un aperitivo a base de vino, con diferentes variedades como el Lillet Rouge, Blanc y Rosé.
 - **Chambord:** Un licor de frambuesa que se utiliza en cócteles como el Martini Francés. 
+
+## Consejos:
+- es importante tomarse el tiempo para disfrutar de la comida, valorar la presentación, y apreciar la compañía
+- Las salsas son clave, el desglasado es un truco útil, y el uso de ingredientes frescos y de alta calidad es esencial. 
