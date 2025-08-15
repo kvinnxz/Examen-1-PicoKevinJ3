@@ -9,3 +9,8 @@ La cocina japonesa se caracteriza por su énfasis en ingredientes frescos y de t
 - **Tempura:** Mariscos y vegetales rebozados y fritos.
 - **Soba:** Fideos finos hechos de trigo sarraceno.
 
+
+# Bebidas Recomendadas:
+- **Sake:**La bebida nacional de Japón, elaborada con arroz fermentado. Se puede disfrutar frío o caliente y es un excelente acompañante para diversos platos japoneses. 
+- **Matcha:** Una variedad de té verde en polvo, conocida por su sabor intenso y preparación ceremonial. 
+- **Yakult:**Bebida probiótica que promueve la salud digestiva. 
