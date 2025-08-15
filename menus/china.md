@@ -13,3 +13,7 @@ La comida china es reconocida por su gran diversidad, sabores intensos y técnic
 - **Tsingtao:**Una cerveza china muy popular, ligera y refrescante, ideal para acompañar platos variados. 
 - **Baijiu:**Un licor blanco chino, destilado y fuerte, considerado la bebida nacional. 
 - **Tés:** El té verde, el té de jazmín y el té oolong son opciones clásicas que complementan bien los sabores de la comida china.
+
+## Consejos:
+- Si la comida es picante, considera bebidas con sabores frescos y refrescantes como la leche de coco o una cerveza ligera. 
+- Es común levantar el cuenco de arroz para comer más fácilmente y usar los palillos para todo tipo de alimentos, incluso los grandes. 
