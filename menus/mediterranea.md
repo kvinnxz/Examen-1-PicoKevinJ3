@@ -12,3 +12,7 @@ La comida mediterránea se caracteriza por un alto consumo de vegetales, frutas,
 - **Vino:** Una bebida fundamental en la dieta mediterránea, con variedades según la región. 
 - **Licores:** Ouzo (Grecia), Limoncello (Italia), Orujo (España). 
 - **Bebidas cítricas:** Agua de Valencia (España), limonada de lavanda (inspirada en el Mediterráneo
+
+## consejos:
+- consumo de alimentos frescos y naturales, con un énfasis en frutas, verduras, cereales integrales y grasas saludables como el aceite de oliva.
+- Se recomienda limitar el consumo de carnes rojas, alimentos procesados y azúcares añadidos
