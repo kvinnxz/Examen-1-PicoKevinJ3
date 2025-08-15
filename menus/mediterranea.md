@@ -2,3 +2,8 @@
 
 ## Descripcion: 
 La comida mediterránea se caracteriza por un alto consumo de vegetales, frutas, granos integrales, legumbres, frutos secos, semillas, aceite de oliva y pescado. Se caracteriza por ser una cocina rica en sabores y aromas, utilizando hierbas y especias en lugar de mucha sal. La base de esta dieta son los alimentos de origen vegetal, aunque también se incluye carne, pero en menor cantidad. 
+
+## Platos Principales:
+- **Fideuá:** Similar a la paella, pero con fideos en lugar de arroz, tradicional de Valencia. 
+-**Gazpacho:**Una sopa fría de tomate, pepino, pimiento y ajo, perfecta para el verano. 
+-**Ajoblanco:** Una sopa fría de almendras, pan, ajo y aceite de oliva, típica de Andalucía. 
