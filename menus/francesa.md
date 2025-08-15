@@ -2,3 +2,8 @@
 
 ## Descripcion:
 La gastronomía francesa se caracteriza por su refinamiento, elegancia y uso de ingredientes frescos de alta calidad. Es conocida por su diversidad regional, técnicas culinarias sofisticadas y una rica historia que ha influenciado a cocinas de todo el mundo
+
+## Platos Descripcion:
+- **Boeuf Bourguignon:**Un estofado de carne de res cocinado lentamente en vino tinto, acompañado de cebollas, champiñones y tocino, según Berlitz. 
+-**Coq au Vin:**Un plato de pollo estofado en vino, tradicionalmente tinto, con champiñones, cebollas y a veces tocino.
+-**Soupe à l'oignon:**Una sopa de cebolla gratinada con queso, tradicionalmente hecha con caldo de carne y vino blanco, según Berlitz. 
